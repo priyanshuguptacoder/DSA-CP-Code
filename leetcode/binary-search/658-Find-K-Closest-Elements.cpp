@@ -2,29 +2,20 @@ class Solution {
 public:
     vector<int> findClosestElements(vector<int>& arr, int k, int x) {
         int n = arr.size();
+        priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> pq;
 
-        int right = lower_bound(arr.begin(), arr.end(), x) - arr.begin();
-        if(right < n && arr[right] == x){
-            right++;
+        for(int i=0; i<n; i++){
+            pq.push({abs(arr[i] - x), arr[i]});
         }
 
-        int left = right - 1;
         vector<int> ans;
         while(k--){
-            if(left < 0){
-                ans.push_back(arr[right++]);
-            }
-            else if(right >= n){
-                ans.push_back(arr[left--]);
-            }
-            else if(abs(arr[left] - x) <= abs(arr[right] - x)){
-                ans.push_back(arr[left--]);
-            }
-            else{
-                ans.push_back(arr[right++]);
-            }
+            int num = pq.top().second;
+            pq.pop();
+
+            ans.push_back(num);
         }
-        
+
         sort(ans.begin(), ans.end());
         return ans;
     }
