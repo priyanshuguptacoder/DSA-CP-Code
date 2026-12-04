@@ -8,7 +8,7 @@ Codeforces, LeetCode, CodeChef &amp; solutions, organized cleanly by rating, top
 
 Synced automatically by SolveBase.
 
-**Total solved: 338**
+**Total solved: 339**
 
 ## Codeforces
 
@@ -39,12 +39,12 @@ Solutions by [priyanshuguptacoder](https://codeforces.com/profile/priyanshugupta
 
 Solutions organized by primary topic folder.
 
-**Solved: 164**
+**Solved: 165**
 
 | Topic | Solved |
 | --- | --- |
 | [array](./leetcode/array) | 23 |
-| [binary-search](./leetcode/binary-search) | 12 |
+| [binary-search](./leetcode/binary-search) | 13 |
 | [breadth-first-search](./leetcode/breadth-first-search) | 4 |
 | [dynamic-programming](./leetcode/dynamic-programming) | 23 |
 | [graph](./leetcode/graph) | 11 |
@@ -104,5 +104,5 @@ Solutions organized by difficulty level.
 | — | 0 |
 
 
-_Last updated: 2026-12-03_
+_Last updated: 2026-12-04_
 <!-- /cf-sync -->
