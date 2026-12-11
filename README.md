@@ -8,7 +8,7 @@ Codeforces, LeetCode, CodeChef &amp; solutions, organized cleanly by rating, top
 
 Synced automatically by SolveBase.
 
-**Total solved: 351**
+**Total solved: 352**
 
 ## Codeforces
 
@@ -39,7 +39,7 @@ Solutions by [priyanshuguptacoder](https://codeforces.com/profile/priyanshugupta
 
 Solutions organized by primary topic folder.
 
-**Solved: 170**
+**Solved: 171**
 
 | Topic | Solved |
 | --- | --- |
@@ -59,7 +59,7 @@ Solutions organized by primary topic folder.
 | [string](./leetcode/string) | 6 |
 | [tree](./leetcode/tree) | 10 |
 | [trie](./leetcode/trie) | 3 |
-| [two-pointers](./leetcode/two-pointers) | 1 |
+| [two-pointers](./leetcode/two-pointers) | 2 |
 | [union-find](./leetcode/union-find) | 3 |
 
 
