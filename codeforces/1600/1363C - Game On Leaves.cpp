@@ -108,7 +108,7 @@ void solve() {
     }
 
     int deg = adj[x].size();
-    if(deg <= 1 || n % 2 == 0){ //If degree should be even then ayush won and when degree is odd then ashish won
+    if(deg <= 1 || (n - 3) % 2 != 0){ //If n - 1 should be even then ashish won and when degree is odd then ayush won
         cout << "Ayush" << endl;
     }
     else{
