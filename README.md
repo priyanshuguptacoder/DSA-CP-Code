@@ -8,13 +8,13 @@ Codeforces, LeetCode, CodeChef &amp; solutions, organized cleanly by rating, top
 
 Synced automatically by SolveBase.
 
-**Total solved: 365**
+**Total solved: 366**
 
 ## Codeforces
 
 Solutions by [priyanshuguptacoder](https://codeforces.com/profile/priyanshuguptacoder), organized by difficulty rating.
 
-**Solved: 155**
+**Solved: 156**
 
 | Difficulty | Solved |
 | --- | --- |
@@ -25,7 +25,7 @@ Solutions by [priyanshuguptacoder](https://codeforces.com/profile/priyanshugupta
 | [1200](./codeforces/1200) | 6 |
 | [1300](./codeforces/1300) | 22 |
 | [1400](./codeforces/1400) | 14 |
-| [1500](./codeforces/1500) | 14 |
+| [1500](./codeforces/1500) | 15 |
 | [1600](./codeforces/1600) | 17 |
 | [1700](./codeforces/1700) | 8 |
 | [1800](./codeforces/1800) | 3 |
