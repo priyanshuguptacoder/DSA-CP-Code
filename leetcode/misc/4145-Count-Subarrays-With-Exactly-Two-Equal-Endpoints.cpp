@@ -2,16 +2,17 @@ class Solution {
 public:
     int countSubarrays(vector<int>& nums) {
         int n = nums.size();
-        int ans = 0;
-        unordered_set<int> st;
+        int cnt = 0;
+        unordered_map<int, int> mp;
 
-        for(int num : nums){
-            if(st.count(num)){
-                ans += 1;
+        for(int r=0; r<n; r++){
+            mp[nums[r]]++;
+
+            if(mp[nums[r]] > 1){
+                cnt++;
             }
-            st.insert(num);
         }
 
-        return ans;
+        return cnt;
     }
 };
